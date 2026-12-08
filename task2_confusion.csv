@@ -1,0 +1,4 @@
+model,TN,FP,FN,TP
+M1 Logistic Regression,82,152,4,386
+M2 SmallCNN,89,145,4,386
+M3 VGG16,97,137,1,389

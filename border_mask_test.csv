@@ -1,0 +1,5 @@
+variant,TN,FP,FN,TP,F1,FP_now_NORMAL,TP_now_NORMAL,mean_P_on_original_FP
+original,97,137,1,389,0.8493,0,0,0.9372
+top masked,91,143,2,388,0.8426,13,2,0.892
+bottom masked,154,80,10,380,0.8941,62,9,0.567
+top+bottom masked,185,49,10,380,0.928,90,9,0.4272

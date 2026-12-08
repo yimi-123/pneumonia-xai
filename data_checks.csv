@@ -1,0 +1,7 @@
+pair,class,images_in_second_split,images_sharing_patient,shared_patient_ids
+train vs val,NORMAL,268,0,0
+train vs val,PNEUMONIA,770,0,0
+train vs test,NORMAL,234,0,0
+train vs test,PNEUMONIA,390,0,0
+val vs test,NORMAL,234,0,0
+val vs test,PNEUMONIA,390,0,0

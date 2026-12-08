@@ -1,0 +1,5 @@
+case,outcome,image_id,true_label,pred_label,P_pneumonia
+C1,TN,IM-0103-0001.jpeg,0,0,0.0
+C2,TP,person100_bacteria_475.jpeg,1,1,1.0
+C3,FP,IM-0001-0001.jpeg,0,1,1.0
+C4,FN,person154_bacteria_728.jpeg,1,0,0.1104

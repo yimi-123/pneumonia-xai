@@ -1,0 +1,5 @@
+case,n_superpixels,surrogate_R2,surrogate_pred_P,model_P
+C1,29,0.408,1.3039,0.0
+C2,43,0.046,1.0,1.0
+C3,42,0.038,0.9999,1.0
+C4,40,0.092,0.093,0.1104
